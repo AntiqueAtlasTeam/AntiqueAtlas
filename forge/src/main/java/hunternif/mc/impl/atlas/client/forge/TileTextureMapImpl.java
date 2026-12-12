@@ -70,7 +70,7 @@ public class TileTextureMapImpl {
         }
 
         if (biomeTag.isIn(Tags.Biomes.IS_SAVANNA)) {
-            return Optional.of(AntiqueAtlasMod.id("savana"));
+            return Optional.of(AntiqueAtlasMod.id("savanna"));
         }
 
         if (biomeTag.isIn((Tags.Biomes.IS_PLATEAU))) {

@@ -56,7 +56,7 @@ public class TileTextureMapImpl {
         }
 
         if (biomeTag.isIn(ConventionalBiomeTags.SAVANNA) || biomeTag.isIn(ConventionalBiomeTags.TREE_SAVANNA)) {
-            return Optional.of(AntiqueAtlasMod.id("savana"));
+            return Optional.of(AntiqueAtlasMod.id("savanna"));
         }
 
         if (biomeTag.isIn((ConventionalBiomeTags.MESA))) {
