@@ -21,7 +21,7 @@ jobs:
       - name: Build
         run: ./gradlew build
       - name: Upload artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           path: |
             fabric/build/libs/*
